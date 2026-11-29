@@ -9,7 +9,7 @@ __pycache__/
 
 # Pastas de dados
 dataset/
-*.csv
+.csv
 
 # Editor / sistema
 .vscode/
