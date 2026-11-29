@@ -8,7 +8,7 @@ __pycache__/
 .env
 
 # Pastas de dados
-
+dataset/
 
 # Editor / sistema
 .vscode/
