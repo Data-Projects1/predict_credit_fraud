@@ -73,3 +73,5 @@ sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/
 - billing_shipping_mismatch - Divergência de endereço de cobrança e envio.<br/>
 - is_ai_generated_scam_attempt - Tentativa de fraude por IA<br/>
 - is_fraud - Indicativo de Fraude. <br/>
+- is_fraud - Indicativo de Fraude. <br/>
+- is_fraud - Indicativo de Fraude. <br/>
