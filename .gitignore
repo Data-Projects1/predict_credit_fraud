@@ -13,3 +13,5 @@ dataset/
 
 # Editor / sistema
 .vscode/
+
+.python-version
