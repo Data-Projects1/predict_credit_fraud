@@ -4,7 +4,7 @@
 
 Este projeto contempla o ciclo completo de um modelo de Machine Learning, baseado no método CRISP desde o entendimento do problema, limpeza de dados, exploração de dados (EDA), modelagem dos dados, treinamento e avaliação do modelo até a disponibilização de uma base de dados com base de prováveis respostas de satisfação depassageiros de companhia aérea.
 
-O modelo foi treinado utilizando o dataset train.csv, com o objetivo de prever se um passageiro estará satisfeito com serviços de uma companhia aérea.
+O modelo foi treinado utilizando o dataset train.csv, com o objetivo de prever se uma transação realizada com o cartão de crédito foi fraude.
 
 O projeto aborda etapas importantes do ciclo CRISP-SP de um modelo de Machine Learning:
 
@@ -72,6 +72,4 @@ sample_submission.csv - arquivo de submissão de exemplo no formato correto.<br/
 - ip_country_mismatch - Divergência país do IP e origem.<br/>
 - billing_shipping_mismatch - Divergência de endereço de cobrança e envio.<br/>
 - is_ai_generated_scam_attempt - Tentativa de fraude por IA<br/>
-- is_fraud - Indicativo de Fraude. <br/>
-- is_fraud - Indicativo de Fraude. <br/>
 - is_fraud - Indicativo de Fraude. <br/>
